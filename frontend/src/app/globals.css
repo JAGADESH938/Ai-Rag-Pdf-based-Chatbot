@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4efe6;
+  --foreground: #1d1a16;
+  --panel: #fffaf0;
+  --panel-strong: #2c241d;
+  --accent: #e56b35;
+  --accent-dark: #9d3f21;
+  --muted: #75695c;
+  --ring: rgba(229, 107, 53, 0.3);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  background:
+    radial-gradient(circle at 10% 15%, rgba(229, 107, 53, 0.22), transparent 30%),
+    radial-gradient(circle at 80% 0%, rgba(44, 36, 29, 0.18), transparent 28%),
+    linear-gradient(135deg, #f4efe6 0%, #efe0c7 42%, #f8f0de 100%);
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+.chat-markdown p {
+  margin-bottom: 0.5rem;
+}
+
+.chat-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.chat-markdown ul,
+.chat-markdown ol {
+  margin: 0.4rem 0 0.6rem 1.25rem;
+}
+
+.chat-markdown ul {
+  list-style: disc;
+}
+
+.chat-markdown ol {
+  list-style: decimal;
+}
+
+.chat-markdown code {
+  border-radius: 0.3rem;
+  background: rgba(29, 26, 22, 0.08);
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.85em;
+}
+
+.chat-markdown pre {
+  margin: 0.5rem 0;
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  background: #1d1a16;
+  color: #f4efe6;
+  padding: 0.75rem;
+}
+
+.chat-markdown pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.chat-markdown strong {
+  font-weight: 700;
+}

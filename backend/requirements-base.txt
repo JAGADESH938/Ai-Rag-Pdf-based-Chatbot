@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+sse-starlette
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+bcrypt>=4.1.0
+email-validator

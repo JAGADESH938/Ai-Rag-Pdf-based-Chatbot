@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backend secrets, env, local DB, caches, and runtime data
+backend/.env
+backend/venv/
+backend/.venv/
+backend/*.db
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/chroma_db/*
+!backend/chroma_db/.gitkeep
+
+# Frontend build, deps, and env
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env*
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# IDE / editors
+.vscode/
+.idea/

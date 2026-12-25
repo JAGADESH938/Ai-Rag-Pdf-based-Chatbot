@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+sse-starlette
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai
+chromadb
+pypdf
+sqlalchemy
+psycopg2-binary
+python-jose[cryptography]
+bcrypt>=4.1.0
+email-validator
